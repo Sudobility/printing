@@ -1,14 +1,9 @@
 /**
- * A block that never breaks across a printed page — the rule a system (music)
- * or a sheet (screenplay) carries. The web app relies on the browser to
- * paginate; this is how a unit tells it where a break may not fall.
+ * Web: the browser paginates, and this tells it where a break may not fall.
  */
 import { createElement } from 'react';
-import type { ReactElement, ReactNode } from 'react';
-
-export interface PrintSliceProps {
-  children: ReactNode;
-}
+import type { ReactElement } from 'react';
+import type { PrintSliceProps } from './print-slice.types.js';
 
 export function PrintSlice({ children }: PrintSliceProps): ReactElement {
   // Inline, not a class: this is the rule the element exists to carry, and

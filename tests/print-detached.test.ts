@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { pageGeometry } from '@sudobility/printing_core';
-import { printDetached } from '../src/print-detached';
+import { pageGeometry } from '../src/core/index';
+import { printDetached } from '../src/web/print-detached';
 
 afterEach(() => {
   vi.restoreAllMocks();
@@ -56,7 +56,10 @@ describe('printDetached', () => {
         if (i >= 0) changeListeners.splice(i, 1);
       },
     };
-    vi.stubGlobal('matchMedia', vi.fn(() => mql));
+    vi.stubGlobal(
+      'matchMedia',
+      vi.fn(() => mql)
+    );
     vi.stubGlobal(
       'print',
       vi.fn(() => {

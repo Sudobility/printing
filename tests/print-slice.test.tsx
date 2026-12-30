@@ -1,6 +1,6 @@
 import { render } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import { PrintSlice } from '../src/print-slice';
+import { PrintSlice } from '../src/platform/print-slice';
 
 describe('PrintSlice', () => {
   it('wraps children in a block that will not break across pages', () => {

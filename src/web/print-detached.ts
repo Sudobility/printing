@@ -7,8 +7,8 @@
  * live view. This is the dance music's print view and the screenwriter app
  * each hand-roll; here once.
  */
-import { pageCss } from '@sudobility/printing_core';
-import type { PageGeometry } from '@sudobility/printing_core';
+import { pageCss } from '../core/geometry.js';
+import type { PageGeometry } from '../core/geometry.js';
 
 export interface DetachedPrintOptions {
   /** Emits the `@page` rule so the printer's page matches the packer's. */

@@ -1,6 +1,6 @@
 import { act, renderHook } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import { useDrawGate } from '../src/use-draw-gate';
+import { useDrawGate } from '../src/react/use-draw-gate';
 
 describe('useDrawGate', () => {
   it('is ready immediately when nothing is expected', () => {
